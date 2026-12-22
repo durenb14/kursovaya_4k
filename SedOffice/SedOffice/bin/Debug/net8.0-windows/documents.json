@@ -1,0 +1,41 @@
+﻿[
+  {
+    "Id": 1,
+    "Number": "ДОГ-2026-01",
+    "Title": "Договор поставки оборудования",
+    "DocType": "Договор",
+    "Category": "Входящий",
+    "Status": "Утвержден",
+    "Author": "Иванов И.И.",
+    "DateCreated": "2026-12-12T21:27:53.6276737+03:00",
+    "Description": "Поставка серверного оборудования для офиса.",
+    "FilePath": "",
+    "HasFileDisplay": "Нет"
+  },
+  {
+    "Id": 2,
+    "Number": "ПР-2026-14",
+    "Title": "Приказ о графике отпусков",
+    "DocType": "Приказ",
+    "Category": "Внутренний",
+    "Status": "На согласовании",
+    "Author": "Петрова А.С.",
+    "DateCreated": "2026-12-19T00:00:00",
+    "Description": "Утверждение графика на следующий квартал.",
+    "FilePath": "Attachments\\ПР-2026-14_20261222_225647_IMMwxCJhSreF0_webp_animated_original_aspect_ratio.gif",
+    "HasFileDisplay": "Да"
+  },
+  {
+    "Id": 3,
+    "Number": "СЗ-2026-08",
+    "Title": "Служебная записка о закупке ПО",
+    "DocType": "Служебная записка",
+    "Category": "Внутренний",
+    "Status": "Черновик",
+    "Author": "Сидоров П.К.",
+    "DateCreated": "2026-12-21T21:27:53.627725+03:00",
+    "Description": "Обоснование продления лицензий.",
+    "FilePath": "",
+    "HasFileDisplay": "Нет"
+  }
+]
